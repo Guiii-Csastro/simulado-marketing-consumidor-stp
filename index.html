@@ -354,7 +354,7 @@ details.rq .why b{color:var(--ink)}
     <div class="hero">
       <span class="tag">Universidade de Itaúna · Fundamentos de Marketing</span>
       <h1>O exercício de revisão do professor, para treinar</h1>
-      <p class="lead">O professor passou 24 objetivas e 12 discursivas. Aqui estão as 24 dele mais 6 de treino, com correção na hora, e as 12 discursivas com resposta modelo para você conferir.</p>
+      <p class="lead">O professor passou 24 objetivas e 12 discursivas. Aqui estão as 24 dele mais 6 de treino, escritas do jeito que ele pergunta na prova, e as 12 discursivas com resposta modelo para você conferir.</p>
     </div>
 
     <div class="card scope">
@@ -377,7 +377,7 @@ details.rq .why b{color:var(--ink)}
           <li><b>Treino extra do resumão</b><span class="grow"></span><span class="when">6</span></li>
           <li><b>Discursivas do exercício (25 a 36)</b><span class="grow"></span><span class="when">12</span></li>
         </ul>
-        <p class="fineprint" style="margin-top:10px">Cada questão diz de onde veio (por exemplo <b>Exercício do prof. · Q5</b>). Os enunciados seguem o resumão que você mandou, que foi feito em cima do exercício do professor, com o mesmo gabarito. O arquivo original do exercício não veio junto: se ele aparecer, dá para trocar pelas palavras do professor.</p>
+        <p class="fineprint" style="margin-top:10px">Cada questão diz de onde veio (por exemplo <b>Exercício do prof. · Q5</b>). O conteúdo e o gabarito seguem o resumão que você mandou, feito em cima do exercício do professor. O formato copia o simulado da 1ª prova dele: caso prático, 5 alternativas, “I PORQUE II” e “É correto o que se afirma em”. O arquivo original do exercício não veio junto: se ele aparecer, dá para trocar pelas palavras do professor.</p>
       </div>
     </div>
 
@@ -475,6 +475,8 @@ details.rq .why b{color:var(--ink)}
       <dl>
         <dt>Gabarito do exercício do professor (letras do arquivo dele)</dt>
         <dd><div class="gab tnum"><span>1 <b>C</b></span><span>2 <b>A</b></span><span>3 <b>D</b></span><span>4 <b>B</b></span><span>5 <b>C</b></span><span>6 <b>A</b></span><span>7 <b>B</b></span><span>8 <b>D</b></span><span>9 <b>B</b></span><span>10 <b>D</b></span><span>11 <b>A</b></span><span>12 <b>C</b></span><span>13 <b>B</b></span><span>14 <b>D</b></span><span>15 <b>A</b></span><span>16 <b>C</b></span><span>17 <b>A</b></span><span>18 <b>C</b></span><span>19 <b>B</b></span><span>20 <b>D</b></span><span>21 <b>B</b></span><span>22 <b>A</b></span><span>23 <b>C</b></span><span>24 <b>D</b></span></div></dd>
+        <dt>Como ele pergunta</dt>
+        <dd>Nas <b>“I PORQUE II”</b>: primeiro decida se cada frase é verdadeira; só depois veja se a II é o <b>motivo</b> da I. Duas verdades que falam de coisas diferentes = “verdadeiras, mas a II não justifica a I”. Alternativa com <b>“exclusivamente”, “jamais”, “sem exceção”, “necessariamente”</b> costuma ser a errada.</dd>
         <dt>Caixa-preta</dt>
         <dd>Estímulos (<b>4 Ps</b> + ambiente: economia, tecnologia, política, cultura) → <b>caixa-preta</b> (características culturais, sociais, pessoais e psicológicas + processo de decisão) → respostas (produto, marca, loja, momento, quantidade).</dd>
         <dt>As 4 influências</dt>
@@ -520,376 +522,436 @@ details.rq .why b{color:var(--ink)}
 
 </div>
 
-<aside class="prof-toast" id="profToast" hidden aria-label="Brincadeira do simulado"><button id="profToastBtn" type="button" tabindex="-1" aria-label="Tá errado! Fechar."><img src="data:image/jpeg;base64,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" alt="" width="170" height="125" decoding="async"><strong>Tá errado!</strong></button></aside>
 <div class="zoom" id="zoomBox" hidden><div class="zoomtop"><span id="zoomCap"></span><button type="button" id="zoomClose">Fechar</button></div><div class="zoomscroll"><img id="zoomImg" alt=""></div></div>
 <script>
 {
+/* Alternativas padrão das questões "I PORQUE II", na ordem que o professor usa. */
+const AR = [
+  "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+  "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+  "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+  "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+  "Ambas as asserções são proposições falsas."
+];
+function ar(w){ return AR.map((t, i) => ({t, w: w[i] || ""})); }
+const PORQUE = ["", "<b>PORQUE</b>"];
+const TAIL_AR = 'A respeito dessas asserções, assinale a opção correta:';
+const TAIL_COMB = 'É correto o que se afirma em:';
+
 const BANCO = [
 {
-  id:1, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q1",
-  stem:'No modelo estímulo–resposta, entre os estímulos e as respostas do comprador existe a <b>caixa-preta</b>. O que fica dentro dela?',
+  id:1, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q1", fixa:true,
+  stem:'Uma fabricante de tênis lança uma promoção nas redes sociais. Um estudante que valoriza conforto e segue influenciadores de corrida vê o anúncio, compara opções e acaba escolhendo outra marca, numa loja on-line, no fim do mês.<br><br>No modelo estímulo–resposta do comportamento do consumidor, compõem a chamada <b>caixa-preta</b> do comprador:',
+  items:[["I","As características culturais, sociais, pessoais e psicológicas do estudante."],["II","O processo de decisão que o estudante percorre até escolher."],["III","A promoção, o preço e o canal de venda definidos pela fabricante."],["IV","A escolha da marca, da loja e do momento da compra."]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"As características do comprador e o seu processo de decisão.", w:""},
-    {t:"Os 4 Ps: produto, preço, praça e promoção.", w:"Os 4 Ps são estímulos de marketing. Eles chegam ao comprador antes da caixa-preta."},
-    {t:"As forças econômicas, tecnológicas, políticas e culturais do ambiente.", w:"Essas são os estímulos do ambiente. Também ficam antes da caixa-preta."},
-    {t:"A escolha do produto, da marca, da loja e do momento da compra.", w:"Isso é a resposta do comprador. Ela vem depois da caixa-preta."}
+    {t:"I e II, apenas.", w:""},
+    {t:"I e III, apenas.", w:"O III é estímulo de marketing (os 4 Ps): fica antes da caixa-preta. E faltou o II."},
+    {t:"II e IV, apenas.", w:"O IV é a resposta do comprador, que vem depois da caixa-preta. E faltou o I."},
+    {t:"I, II e IV, apenas.", w:"O IV é resposta (escolha da marca, da loja, do momento), não caixa-preta."},
+    {t:"I, II, III e IV.", w:"O III é estímulo e o IV é resposta: os dois ficam fora da caixa-preta."}
   ],
   correta:0,
-  why:'Caixa-preta = <b>características do comprador</b> (culturais, sociais, pessoais e psicológicas) + <b>processo de decisão</b>. É o que acontece por dentro e não se observa diretamente. Os estímulos ficam antes e as respostas ficam depois.'
+  why:'Caixa-preta = <b>características do comprador</b> (culturais, sociais, pessoais e psicológicas) + <b>processo de decisão</b> (I e II). Os 4 Ps (III) são estímulos, e a escolha da marca e da loja (IV) é a resposta.'
 },
 {
-  id:2, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q2",
-  stem:'No modelo estímulo–resposta, <b>produto, preço, praça e promoção</b> são:',
-  alts:[
-    {t:"Estímulos de marketing.", w:""},
-    {t:"Características pessoais do comprador.", w:"As características ficam dentro da caixa-preta. Os 4 Ps vêm de fora: são estímulos."},
-    {t:"Respostas do comprador à oferta.", w:"Resposta é o que o comprador escolhe (produto, marca, loja). Os 4 Ps são o que a empresa oferece."},
-    {t:"Etapas do processo de decisão.", w:"As etapas da decisão são necessidade, busca, avaliação, decisão e pós-compra."}
-  ],
+  id:2, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q2", fixa:true,
+  stem:'Uma rede de farmácias reduz o preço do protetor solar, coloca o produto na entrada das lojas e anuncia a oferta na rádio local durante o verão.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","No modelo estímulo–resposta, o produto, o preço, a praça e a promoção definidos pela rede são estímulos de marketing e não fazem parte da caixa-preta do consumidor."],PORQUE,["II","A caixa-preta reúne as características do comprador e o seu processo de decisão, que não são observados diretamente pela empresa."]],
+  tail:TAIL_AR,
+  alts:ar(["",
+    "A II explica a I: se a caixa-preta é só o que está dentro do comprador, os 4 Ps, que vêm da empresa, ficam de fora.",
+    "A II é verdadeira: a caixa-preta é características do comprador + processo de decisão.",
+    "A I é verdadeira: os 4 Ps são estímulos de marketing.",
+    "As duas são verdadeiras."]),
   correta:0,
-  why:'Os 4 Ps são os <b>estímulos de marketing</b>. Ao lado deles vêm os estímulos do ambiente (economia, tecnologia, política e cultura). Pegadinha do exercício: os 4 Ps <b>não</b> fazem parte da caixa-preta.'
+  why:'As duas são verdadeiras e a II justifica a I. Os 4 Ps são <b>estímulos de marketing</b> e ficam antes da caixa-preta, porque a caixa-preta é só o que está <b>dentro do comprador</b>: características + processo de decisão.'
 },
 {
   id:3, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q3",
-  stem:'Na Índia, o McDonald’s mudou o cardápio por causa dos costumes e da religião do país. Qual grupo de influência sobre a compra explica essa adaptação?',
+  stem:'Ao entrar no mercado indiano, uma grande rede norte-americana de lanches retirou a carne bovina do cardápio e criou opções vegetarianas, depois de constatar que boa parte da população segue preceitos religiosos e costumes alimentares próprios. Um analista comentou que “a empresa mudou o produto, e não o consumidor”.<br><br>Considerando os grupos de fatores que influenciam o comportamento de compra, assinale a opção correta:',
   alts:[
-    {t:"Culturais: cultura, subcultura e classe social.", w:""},
-    {t:"Sociais: família, grupos de referência e status.", w:"Social é família, amigos e influenciadores. Religião e costumes de um povo apontam para cultura."},
-    {t:"Pessoais: idade, renda, ocupação e estilo de vida.", w:"Pessoal é renda, idade e profissão. Religião e costumes são cultura."},
-    {t:"Psicológicos: motivação, percepção e crenças.", w:"A crença psicológica é individual, aprendida pela pessoa. O costume e a religião de um país são cultura e subcultura."}
+    {t:"A adaptação responde a fatores culturais, como cultura e subcultura, que moldam os valores e os hábitos de consumo de um povo.", w:""},
+    {t:"A adaptação responde a fatores pessoais, pois a renda média do consumidor indiano define sozinha o que ele pode ou não comer.", w:"Renda é fator pessoal, mas o caso fala de religião e costumes: cultura e subcultura."},
+    {t:"A adaptação responde a fatores psicológicos, já que a motivação individual de cada cliente é o único elemento capaz de explicar a mudança do cardápio.", w:"Motivação é psicológica e individual. Religião e costume de um país são cultura e subcultura."},
+    {t:"A empresa errou ao adaptar o cardápio, pois o marketing moderno determina que o produto seja idêntico em todos os países para garantir escala.", w:"A revisão traz o caso justamente como acerto: adaptar a oferta à cultura local."},
+    {t:"A decisão foi provocada exclusivamente por fatores sociais, como a opinião de influenciadores digitais contratados pela marca no país.", w:"Influenciador é fator social, e o caso não fala deles. É cultura."}
   ],
   correta:0,
   why:'Religião e costumes = <b>fatores culturais</b> (cultura e subcultura). A empresa adaptou a oferta aos hábitos e às restrições religiosas do lugar.'
 },
 {
-  id:4, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q4",
-  stem:'Entre as influências sociais, qual é apontada como <b>a organização de consumo mais importante da sociedade</b>?',
-  alts:[
-    {t:"A família.", w:""},
-    {t:"Os grupos de referência.", w:"Grupos de referência influenciam as escolhas, mas a organização de consumo mais importante é a família."},
-    {t:"A classe social.", w:"Classe social entra nos fatores culturais, não nos sociais."},
-    {t:"Os influenciadores digitais.", w:"Eles são um tipo de grupo de referência. A mais importante é a família."}
-  ],
-  correta:0,
-  why:'A <b>família</b> é a organização de consumo mais importante da sociedade. <b>Grupo de referência</b> = pessoas ou grupos que influenciam atitudes ou escolhas, inclusive pelo digital.'
+  id:4, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q4", fixa:true,
+  stem:'Uma marca de material escolar percebe que, na volta às aulas, quem decide a compra quase nunca é a criança sozinha: os pais escolhem, os irmãos opinam e youtubers mirins influenciam a lista.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","Entre as influências sociais sobre a compra, a família é considerada a organização de consumo mais importante da sociedade."],PORQUE,["II","Grupos de referência são pessoas ou grupos que influenciam atitudes ou escolhas e podem atuar também no ambiente digital."]],
+  tail:TAIL_AR,
+  alts:ar([
+    "As duas são verdadeiras, mas a II fala de grupos de referência e não explica por que a família é a mais importante.",
+    "",
+    "A II é verdadeira: grupos de referência influenciam e podem atuar no digital.",
+    "A I é verdadeira: a família é a organização de consumo mais importante.",
+    "As duas são verdadeiras."]),
+  correta:1,
+  why:'As duas são verdadeiras, mas uma não explica a outra. A I fala da <b>família</b> (a organização de consumo mais importante); a II define <b>grupo de referência</b>. Na “I PORQUE II”, confira sempre se a II é o motivo da I.'
 },
 {
   id:5, tema:"Comportamento do consumidor", fonte:"Exercício do prof. · Q8",
-  stem:'A <b>Lu do Magalu</b>, personagem que conversa com os clientes nas redes e nos anúncios, é exemplo de qual influência sobre o consumidor?',
+  stem:'Uma grande varejista brasileira criou uma personagem virtual que apresenta produtos, responde clientes nas redes sociais e estrela campanhas. Com o tempo, muitos consumidores passaram a seguir as recomendações da personagem antes de decidir uma compra.<br><br>Considerando os fatores que influenciam o comportamento do consumidor, a personagem atua principalmente como:',
   alts:[
-    {t:"Social: referência digital, figura influenciadora da própria marca.", w:""},
-    {t:"Cultural: a subcultura e a religião dos clientes da loja.", w:"Cultura é costume, religião, classe social. A Lu influencia como uma referência: fator social."},
-    {t:"Pessoal: a renda, a idade, a ocupação e o estilo de vida dos clientes do Magalu.", w:"Renda e ocupação são fatores pessoais, e a Lu não tem a ver com eles."},
-    {t:"Psicológica: a crença negativa criada por uma experiência ruim.", w:"Não é crença por experiência ruim. A Lu funciona como influenciadora: fator social."}
+    {t:"Uma referência digital da própria marca, que humaniza a relação e exerce influência social sobre a escolha.", w:""},
+    {t:"Um fator cultural, pois a personagem altera de forma definitiva a religião e os costumes da população brasileira.", w:"Cultura é costume, religião, classe social. A personagem influencia como referência: fator social."},
+    {t:"Um fator pessoal, uma vez que a personagem determina a renda, a idade e a ocupação de quem a acompanha nas redes.", w:"Renda e ocupação são fatores pessoais, e a personagem não mexe nelas."},
+    {t:"Um estímulo do ambiente macroeconômico, equivalente a uma mudança na taxa de juros ou na inflação do país.", w:"Estímulo do ambiente é economia, tecnologia, política. A personagem é da marca e influencia como referência."},
+    {t:"Um elemento irrelevante para a decisão, pois o consumidor racional ignora completamente personagens criados por marcas.", w:"O caso diz o contrário: os clientes seguem as recomendações dela."}
   ],
   correta:0,
-  why:'A Lu é uma persona da própria marca que funciona como <b>grupo de referência digital</b>. Ela humaniza a relação e influencia a escolha, então é <b>fator social</b>.'
+  why:'A Lu do Magalu é uma persona da própria marca que funciona como <b>grupo de referência digital</b>: humaniza a relação e influencia a escolha. É <b>fator social</b>.'
 },
 {
   id:6, tema:"Tipos de compra", fonte:"Exercício do prof. · Q5",
-  stem:'Ana comprou um colchão caro. As marcas pareciam quase iguais e, depois da compra, ela ficou insegura e foi ler avaliações para confirmar que escolheu bem. Esse comportamento de compra é:',
+  stem:'Depois de semanas pesquisando, uma professora comprou um colchão caro. As três marcas finalistas tinham preço, garantia e tecnologia muito parecidos. Na semana seguinte, ela começou a ler avaliações na internet e a perguntar às amigas se tinha feito a melhor escolha.<br><br>Considerando os quatro comportamentos de compra (envolvimento do comprador × diferenças entre marcas), assinale a opção correta:',
   alts:[
-    {t:"Com redução de dissonância.", w:""},
-    {t:"Complexo, porque o colchão era caro.", w:"Complexo é alto envolvimento com marcas <b>muito diferentes</b> (ex.: carro). Aqui as marcas eram parecidas."},
-    {t:"De busca por variedade.", w:"Variedade é baixo envolvimento: trocar de marca por curiosidade."},
-    {t:"Habitual.", w:"Habitual é baixo envolvimento e compra por costume (ex.: sal)."}
+    {t:"Trata-se de compra com redução de dissonância: alto envolvimento, marcas parecidas e busca de confirmação depois da decisão.", w:""},
+    {t:"Trata-se de compra complexa, pois todo produto caro gera automaticamente esse comportamento, independentemente das diferenças entre marcas.", w:"Complexa exige marcas muito diferentes. Aqui eram parecidas."},
+    {t:"Trata-se de compra habitual, já que a professora repetiu a marca que sempre usou, sem comparar nenhuma outra opção.", w:"Ela pesquisou por semanas e comparou três marcas: não é habitual."},
+    {t:"Trata-se de busca por variedade, porque ela trocou de marca apenas por curiosidade, com baixo envolvimento.", w:"Colchão caro é alto envolvimento. Variedade é coisa de biscoito."},
+    {t:"A dúvida depois da compra indica apenas que a loja fez uma pesquisa de mercado ruim, sem relação com o comportamento do consumidor.", w:"A dúvida pós-compra é a dissonância cognitiva, um comportamento do consumidor."}
   ],
   correta:0,
   why:'Compra importante (<b>alto envolvimento</b>) + <b>marcas parecidas</b> + dúvida depois = <b>redução de dissonância</b>. A dissonância cognitiva pós-compra é o desconforto depois de uma decisão importante: a pessoa procura informação para confirmar que escolheu bem.'
 },
 {
   id:7, tema:"Tipos de compra", fonte:"Exercício do prof. · Q6",
-  stem:'Pedro gosta do biscoito que sempre compra, mas hoje levou outro sabor só para experimentar. Esse comportamento é:',
+  stem:'No supermercado, um estudante pega o pacote de biscoito que compra toda semana, mas resolve levar um sabor novo de outra marca “só para provar”. Ele não tem nenhuma reclamação do biscoito de sempre.<br><br>À luz dos tipos de comportamento de compra, assinale a opção correta:',
   alts:[
-    {t:"Busca por variedade.", w:""},
-    {t:"Redução de dissonância.", w:"Dissonância é dúvida depois de uma compra importante. Biscoito é baixo envolvimento."},
-    {t:"Compra complexa.", w:"Complexa é alto envolvimento, com pesquisa e comparação intensas."},
-    {t:"Insatisfação com a marca.", w:"Ele não está insatisfeito. Trocar sem estar insatisfeito é justamente a busca por variedade."}
+    {t:"O comportamento é de busca por variedade: baixo envolvimento e troca de marca por curiosidade, sem insatisfação.", w:""},
+    {t:"O comportamento é de redução de dissonância, porque o estudante ficará inseguro depois da compra e buscará confirmação.", w:"Dissonância é dúvida depois de uma compra importante. Biscoito é baixo envolvimento."},
+    {t:"O comportamento é de compra complexa, já que a troca de marca exige pesquisa intensa e comparação detalhada de atributos.", w:"Ele trocou na hora, sem pesquisar. Complexa é alto envolvimento."},
+    {t:"A troca prova que o estudante está insatisfeito, e a marca anterior deve rever imediatamente a qualidade do seu produto.", w:"Ele não tem reclamação nenhuma. Trocar sem estar insatisfeito é variedade."},
+    {t:"O comportamento é habitual, pois todo produto de baixo preço é comprado sempre da mesma marca, sem exceção.", w:"Ele trocou de marca: não foi hábito. E esse “sem exceção” é a cara de alternativa errada."}
   ],
   correta:0,
   why:'Baixo envolvimento + diferenças percebidas + troca por curiosidade = <b>busca por variedade</b>. Variedade é trocar de marca <b>sem estar insatisfeito</b>.'
 },
 {
   id:8, tema:"Tipos de compra", fonte:"Treino extra do resumão",
-  stem:'Um estudante passa semanas pesquisando antes de comprar um notebook caro e vê muitas diferenças entre as marcas. A compra é:',
+  stem:'Um estudante de engenharia vai investir o salário de três meses num notebook. Ele percebe grandes diferenças entre as marcas em processador, tela, bateria e assistência técnica, e passa semanas lendo análises e comparando configurações antes de decidir.<br><br>Com base nos quatro comportamentos de compra, essa situação caracteriza:',
   alts:[
-    {t:"Complexa.", w:""},
-    {t:"Habitual.", w:"Habitual é compra por costume, sem comparar. Aqui ele pesquisou por semanas."},
-    {t:"Com redução de dissonância.", w:"Dissonância é com marcas <b>parecidas</b>. Aqui as diferenças entre as marcas são grandes."},
-    {t:"De busca por variedade.", w:"Variedade é baixo envolvimento. Notebook caro é alto envolvimento."}
+    {t:"Compra complexa, marcada por alto envolvimento do comprador e grandes diferenças percebidas entre as marcas.", w:""},
+    {t:"Compra habitual, marcada por baixo envolvimento e pela repetição automática da marca usada anteriormente.", w:"Ele pesquisou por semanas: não é hábito."},
+    {t:"Compra com redução de dissonância, porque as marcas de notebook são percebidas como praticamente idênticas.", w:"Ele percebe grandes diferenças entre as marcas. Dissonância é com marcas parecidas."},
+    {t:"Busca por variedade, já que o estudante deseja experimentar uma marca nova apenas por curiosidade.", w:"Variedade é baixo envolvimento. Notebook caro é alto envolvimento."},
+    {t:"Compra por impulso, pois o preço elevado elimina qualquer necessidade de comparar as alternativas disponíveis.", w:"É o contrário: preço alto faz a pessoa comparar mais."}
   ],
   correta:0,
   why:'<b>Alto envolvimento</b> + <b>grandes diferenças entre as marcas</b> = compra complexa, com pesquisa e comparação intensas. O quadro 2×2 cruza envolvimento (alto ou baixo) com diferença entre marcas (grande ou pequena).'
 },
 {
-  id:9, tema:"Decisão e adoção", fonte:"Exercício do prof. · Q7",
-  stem:'Qual é a ordem das etapas de <b>adoção de um produto novo</b>?',
+  id:9, tema:"Decisão e adoção", fonte:"Exercício do prof. · Q7", fixa:true,
+  stem:'Quando o Pix foi lançado, muitos brasileiros primeiro ouviram falar dele no noticiário, depois procuraram entender como funcionava, pensaram se era seguro, fizeram uma primeira transferência pequena e, por fim, passaram a usá-lo no dia a dia.<br><br>Sobre as etapas de adoção de um produto novo, avalie as afirmações:',
+  items:[["I","A primeira etapa é a consciência, em que o consumidor descobre que a novidade existe."],["II","A experimentação acontece antes da avaliação, pois só é possível avaliar o que já foi testado."],["III","Oferecer teste grátis, amostra ou demonstração é uma ação de marketing típica da etapa de experimentação."],["IV","As etapas de adoção são as mesmas do processo de decisão de compra: necessidade, busca, avaliação, decisão e pós-compra."]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"Consciência → interesse → avaliação → experimentação → adoção.", w:""},
-    {t:"Necessidade → busca de informações → avaliação → decisão → pós-compra.", w:"Essa é a decisão de compra, não a adoção de produto novo. Pegadinha clássica."},
-    {t:"Interesse → consciência → experimentação → avaliação → adoção.", w:"Primeiro a pessoa precisa saber que o produto existe: consciência."},
-    {t:"Consciência → experimentação → interesse → adoção → avaliação.", w:"A pessoa avalia antes de testar, e só adota no fim."}
+    {t:"I, apenas.", w:"O III também está certo: teste grátis é ação da etapa de experimentação."},
+    {t:"I e III, apenas.", w:""},
+    {t:"II e IV, apenas.", w:"II e IV estão errados: a avaliação vem antes da experimentação, e adoção não é o processo de decisão."},
+    {t:"I, II e III, apenas.", w:"O II está errado: a avaliação vem antes da experimentação."},
+    {t:"I, III e IV, apenas.", w:"O IV está errado: essa é a sequência da decisão de compra, que é outra coisa."}
   ],
-  correta:0,
-  why:'Adoção: <b>consciência</b> (“isso existe?”) → <b>interesse</b> (“quero saber mais?”) → <b>avaliação</b> (“vale a pena para mim?”) → <b>experimentação</b> (“posso testar?”) → <b>adoção</b> (“vou passar a usar?”). Exemplo: o Pix. Não confunda com as 5 etapas da decisão de compra.'
+  correta:1,
+  why:'Adoção: <b>consciência</b> (“isso existe?”) → <b>interesse</b> → <b>avaliação</b> (“vale a pena para mim?”) → <b>experimentação</b> (“posso testar?”) → <b>adoção</b>. Não confunda com as 5 etapas da decisão de compra.'
 },
 {
   id:10, tema:"Decisão e adoção", fonte:"Treino extra do resumão",
-  stem:'No processo de decisão de compra, em que etapa o cliente avalia se ficou satisfeito, recomenda o produto ou pede a troca?',
+  stem:'Um mês depois de comprar uma air fryer, uma cliente gravou um vídeo elogiando o aparelho, indicou a loja para duas vizinhas e voltou para comprar a versão maior para a mãe.<br><br>No processo de decisão de compra em cinco etapas, esse comportamento corresponde à etapa de:',
   alts:[
-    {t:"Comportamento pós-compra.", w:""},
-    {t:"Decisão de compra.", w:"Decisão é escolher e comprar. Satisfação e recomendação vêm depois."},
-    {t:"Avaliação das alternativas.", w:"Nessa etapa ele compara as opções, antes de comprar."},
-    {t:"Reconhecimento da necessidade.", w:"Essa é a primeira etapa: perceber um problema ou um desejo."}
+    {t:"Comportamento pós-compra, em que o consumidor avalia a satisfação e decide se recomenda ou recompra.", w:""},
+    {t:"Reconhecimento da necessidade, em que o consumidor percebe pela primeira vez um problema ou um desejo.", w:"Essa é a primeira etapa, antes de comprar. Aqui ela já comprou e está avaliando."},
+    {t:"Busca de informações, em que o consumidor procura opções e opiniões antes de escolher o que comprar.", w:"A busca vem antes da compra."},
+    {t:"Avaliação das alternativas, em que o consumidor compara preço, atributos e marcas disponíveis.", w:"A comparação vem antes da compra."},
+    {t:"Adoção, última etapa do processo de decisão, que substitui a decisão de compra propriamente dita.", w:"Adoção é da sequência de produto novo, não do processo de decisão de compra."}
   ],
   correta:0,
   why:'Decisão de compra em 5 etapas: <b>1</b> reconhecimento da necessidade → <b>2</b> busca de informações → <b>3</b> avaliação das alternativas → <b>4</b> decisão de compra → <b>5</b> comportamento pós-compra (satisfação, reclamação ou recompra).'
 },
 {
-  id:11, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q9",
-  stem:'O que é <b>pesquisa de marketing</b>?',
+  id:11, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q9", fixa:true,
+  stem:'O dono de uma cafeteria quer entender por que as vendas do almoço caíram. O sobrinho dele sugeriu “fazer uma enquete no Instagram e pronto”. Um consultor respondeu que isso não basta.<br><br>Sobre o conceito de pesquisa de marketing, avalie as afirmações:',
+  items:[["I","É o processo sistemático de planejar, coletar, analisar e apresentar dados relevantes para uma situação ou decisão de marketing."],["II","Uma enquete rápida nas redes sociais, por si só, já constitui uma pesquisa de marketing completa."],["III","Coletar os dados disponíveis é apenas uma parte de um processo maior."],["IV","A pesquisa pode combinar entrevistas com clientes, análise das vendas e comparação com concorrentes para apoiar a decisão."]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"Planejar, coletar, analisar e apresentar dados de forma sistemática para uma decisão.", w:""},
-    {t:"Fazer uma enquete nas redes sociais para saber o que o público acha da marca e dos produtos dela.", w:"Pesquisa de marketing não se resume a uma enquete."},
-    {t:"Juntar os dados que a empresa já tem disponíveis no sistema de vendas e no cadastro de clientes.", w:"Também não se resume a coletar os dados disponíveis."},
-    {t:"Divulgar o produto e contar quantos clientes compraram depois da campanha.", w:"Isso é medir o resultado de uma campanha, não o processo da pesquisa."}
+    {t:"I e II, apenas.", w:"O II está errado: pesquisa não se resume a uma enquete. E faltaram III e IV."},
+    {t:"II e III, apenas.", w:"O II está errado, e a definição (I) ficou de fora."},
+    {t:"I, III e IV, apenas.", w:""},
+    {t:"II, III e IV, apenas.", w:"O II está errado, e a definição (I) ficou de fora."},
+    {t:"I, II, III e IV.", w:"O II está errado: uma enquete sozinha não é pesquisa de marketing."}
   ],
-  correta:0,
-  why:'Pesquisa de marketing é o <b>processo sistemático</b> de <b>planejar, coletar, analisar e apresentar</b> dados relevantes para uma situação ou decisão de marketing.'
+  correta:2,
+  why:'Pesquisa de marketing é o <b>processo sistemático</b> de <b>planejar, coletar, analisar e apresentar</b> dados relevantes para uma decisão. Não se resume a uma enquete nem a coletar dados disponíveis.'
 },
 {
-  id:12, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q10",
-  stem:'Qual é a <b>primeira</b> etapa de uma pesquisa de marketing?',
-  alts:[
-    {t:"Definir o problema e os objetivos.", w:""},
-    {t:"Coletar as informações com questionários.", w:"Coletar é a 3ª etapa. A pesquisa não começa coletando dados."},
-    {t:"Desenvolver o plano de pesquisa.", w:"É a 2ª etapa: só dá para planejar depois de saber qual é o problema."},
-    {t:"Analisar os dados de vendas.", w:"Analisar é a 4ª etapa."}
-  ],
-  correta:0,
-  why:'As 6 etapas: <b>1</b> definir o problema e os objetivos → <b>2</b> desenvolver o plano → <b>3</b> coletar → <b>4</b> analisar → <b>5</b> apresentar os resultados → <b>6</b> tomar a decisão.'
+  id:12, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q10", fixa:true,
+  stem:'Preocupada com a queda nas vendas, a gerente de uma loja de roupas mandou a equipe sair imediatamente aplicando questionários na rua, “para ganhar tempo”, sem definir o que queria descobrir.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","A pesquisa de marketing deve começar pela definição do problema e dos objetivos, deixando claro qual decisão precisa de informação."],PORQUE,["II","A coleta de dados é a primeira e mais importante etapa da pesquisa e, por isso, deve ser feita antes de qualquer planejamento."]],
+  tail:TAIL_AR,
+  alts:ar([
+    "A II é falsa: coletar é só a 3ª etapa, depois de definir o problema e planejar.",
+    "A II é falsa: a pesquisa não começa coletando dados.",
+    "",
+    "É o contrário: a I é verdadeira e a II é falsa.",
+    "A I é verdadeira: a primeira etapa é definir o problema e os objetivos."]),
+  correta:2,
+  why:'A I é verdadeira e a II é falsa. As 6 etapas: <b>1</b> definir o problema e os objetivos → <b>2</b> desenvolver o plano → <b>3</b> coletar → <b>4</b> analisar → <b>5</b> apresentar os resultados → <b>6</b> tomar a decisão.'
 },
 {
   id:13, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q11",
-  stem:'Uma rede dá 15% de desconto em algumas lojas (teste) e não dá em outras parecidas (controle), para medir o efeito do desconto nas vendas. Que tipo de pesquisa é essa?',
+  stem:'Uma rede de supermercados quer saber se um desconto de 15% realmente aumenta as vendas de café. Ela escolhe lojas parecidas: em algumas aplica o desconto (lojas teste) e em outras mantém o preço (lojas controle), e compara os resultados depois de um mês.<br><br>Com base nos tipos de pesquisa de marketing, assinale a opção correta:',
   alts:[
-    {t:"Causal.", w:""},
-    {t:"Exploratória.", w:"Exploratória serve para entender um problema pouco claro e levantar hipóteses."},
-    {t:"Descritiva.", w:"Descritiva mede quanto, quem, quando. Aqui se testa causa e efeito."},
-    {t:"Bibliográfica.", w:"Bibliográfica usa material publicado. Aqui houve um teste nas lojas."}
+    {t:"Trata-se de pesquisa causal, que testa se uma variável provoca mudança em outra, controlando as demais.", w:""},
+    {t:"Trata-se de pesquisa exploratória, usada quando o problema é pouco compreendido e se quer apenas levantar hipóteses.", w:"Exploratória serve para entender um problema pouco claro. Aqui se testa causa e efeito."},
+    {t:"Trata-se de pesquisa descritiva, cujo único objetivo é medir o perfil e a frequência de compra dos clientes da rede.", w:"Descritiva mede quanto, quem, quando. Grupo teste × controle é causal."},
+    {t:"Trata-se de pesquisa com dados secundários, pois os resultados de vendas já existiam antes de o teste começar.", w:"As vendas do teste foram geradas agora, para esse problema: dado primário. E o tipo é causal."},
+    {t:"Não se trata de pesquisa, pois experimentos com preço são apenas ações promocionais, sem nenhum valor de informação.", w:"Experimento é uma técnica de pesquisa, justamente a da causal."}
   ],
   correta:0,
   why:'Testar se X provoca mudança em Y, com grupo teste e grupo controle = <b>causal</b>. Macete: exploratória = entender; descritiva = medir; causal = testar efeito.'
 },
 {
-  id:14, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q12",
-  stem:'São <b>dados secundários</b>:',
-  alts:[
-    {t:"Dados já coletados antes, para outro propósito, como os do IBGE.", w:""},
-    {t:"Dados coletados agora, só para o problema desta pesquisa, pela própria empresa.", w:"Esses são os dados primários."},
-    {t:"Dados de menor importância, usados só se sobrar tempo.", w:"Secundário fala da origem do dado, não da importância dele."},
-    {t:"Respostas de um questionário feito para a própria empresa.", w:"Questionário feito para a empresa gera dado primário."}
-  ],
+  id:14, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q12", fixa:true,
+  stem:'Antes de abrir uma academia em Itaúna, um empreendedor consultou dados do IBGE sobre a faixa etária e a renda da população da cidade, em vez de contratar logo uma pesquisa de campo.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","Ao usar os dados do IBGE, o empreendedor obtém informações de forma mais rápida e com menor custo do que numa coleta própria."],PORQUE,["II","Dados secundários são aqueles coletados anteriormente para outro propósito e que, por isso, já estão disponíveis para consulta."]],
+  tail:TAIL_AR,
+  alts:ar(["",
+    "A II explica a I: é por já existirem que os dados secundários são rápidos e baratos.",
+    "A II é verdadeira: é a definição de dado secundário.",
+    "A I é verdadeira: menor custo e mais rapidez são a vantagem dos secundários.",
+    "As duas são verdadeiras."]),
   correta:0,
-  why:'Secundários: <b>já coletados anteriormente para outro propósito</b> (IBGE, estudos publicados, dados de vendas). Vantagem: menor custo e mais rapidez. Limitação: podem estar desatualizados ou não se encaixar no problema.'
+  why:'As duas são verdadeiras e a II justifica a I. Secundários: <b>já coletados anteriormente para outro propósito</b> (IBGE, estudos publicados, vendas). Vantagem: menor custo e mais rapidez. Limitação: podem estar desatualizados ou não servir bem ao problema.'
 },
 {
-  id:15, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q13",
-  stem:'Sobre o <b>grupo de foco</b>, é correto afirmar que:',
+  id:15, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q13", fixa:true,
+  stem:'Uma marca de sorvetes reuniu oito consumidoras numa sala, com um moderador conduzindo a conversa sobre sabores, embalagens e momentos de consumo, para entender o que elas pensam e sentem sobre a categoria.<br><br>Sobre a técnica utilizada e os tipos de pesquisa, avalie as afirmações:',
+  items:[["I","Trata-se de um grupo de foco, técnica qualitativa baseada numa conversa moderada com um pequeno grupo de participantes."],["II","Por reunir poucas pessoas, a técnica é quantitativa e mede proporções exatas do mercado."],["III","Os resultados do grupo permitem, por si sós, generalização estatística para todo o mercado de sorvetes."],["IV","A técnica é útil para explorar percepções e gerar hipóteses que depois podem ser medidas."]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"É qualitativo: conversa moderada com um grupo pequeno, de 6 a 10 pessoas.", w:""},
-    {t:"É quantitativo: mede a porcentagem de clientes do mercado inteiro.", w:"Grupo de foco é qualitativo. Medir porcentagem é pesquisa quantitativa."},
-    {t:"É um experimento que compara um grupo teste com um grupo controle.", w:"Grupo teste e grupo controle é experimento, da pesquisa causal."},
-    {t:"Permite generalizar o resultado, estatisticamente, para todo o mercado consumidor.", w:"Pesquisa qualitativa não costuma permitir generalização estatística."}
+    {t:"I, apenas.", w:"O IV também está certo: grupo de foco serve para explorar percepções e gerar hipóteses."},
+    {t:"I e IV, apenas.", w:""},
+    {t:"II e III, apenas.", w:"II e III estão errados: é qualitativo e não generaliza estatisticamente."},
+    {t:"I, III e IV, apenas.", w:"O III está errado: pesquisa qualitativa não costuma permitir generalização estatística."},
+    {t:"I, II, III e IV.", w:"II e III estão errados."}
   ],
-  correta:0,
-  why:'Grupo de foco = técnica <b>qualitativa</b>, discussão <b>moderada</b> com <b>6 a 10 pessoas</b>. Serve para explorar percepções e gerar hipóteses.'
+  correta:1,
+  why:'Grupo de foco = técnica <b>qualitativa</b>, discussão <b>moderada</b> com <b>6 a 10 pessoas</b>. Serve para explorar percepções e gerar hipóteses, mas não permite generalização estatística por si só.'
 },
 {
   id:16, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q14",
-  stem:'Amostragem <b>por conveniência, por julgamento e por quotas</b> são formas de amostragem:',
+  stem:'Para lançar um energético, um estagiário entrevistou apenas colegas da faculdade que encontrou no intervalo, escolhendo quem estava mais perto. O gerente comentou que a amostra era “cômoda, mas perigosa”.<br><br>Sobre amostragem, assinale a opção correta:',
   alts:[
-    {t:"Não probabilística.", w:""},
-    {t:"Probabilística.", w:"Probabilística é aleatória simples, estratificada ou por conglomerados."},
-    {t:"Estratificada.", w:"Estratificada é um tipo de amostragem probabilística."},
-    {t:"Por censo, com toda a população.", w:"Censo ouve todo mundo. Não é amostra."}
+    {t:"A amostra é não probabilística por conveniência, e o que é conveniente não é necessariamente representativo do público.", w:""},
+    {t:"A amostra é probabilística, pois cada entrevistado foi escolhido com probabilidade conhecida, segundo um desenho amostral.", w:"Pegar quem está perto não tem probabilidade conhecida: é não probabilística."},
+    {t:"A amostra é aleatória simples, já que o estagiário não usou nenhum critério formal para escolher os entrevistados.", w:"Aleatória simples é sorteio com probabilidade conhecida. Pegar quem está perto é conveniência."},
+    {t:"Amostragem por julgamento, por quotas e por conveniência são tipos de amostragem probabilística estratificada.", w:"As três são não probabilísticas. Estratificada é que é probabilística."},
+    {t:"A forma de escolher os participantes nunca interfere no resultado, desde que o número de entrevistas seja grande.", w:"A revisão diz o contrário: a qualidade da escolha influencia fortemente os resultados."}
   ],
   correta:0,
   why:'Não probabilística: a seleção não segue sorteio com probabilidade conhecida (<b>conveniência, julgamento, quotas</b>). Probabilística: aleatória simples, estratificada, conglomerados. Conveniente não é necessariamente representativo.'
 },
 {
   id:17, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q15",
-  stem:'Qual é uma boa prática ao montar uma <b>escala Likert</b>?',
+  stem:'Uma clínica colocou no questionário de satisfação a seguinte afirmação, para ser respondida numa escala de 1 (discordo totalmente) a 5 (concordo totalmente): <i>“Você concorda que o nosso atendimento rápido e o nosso preço justo são excelentes?”</i><br><br>Considerando as boas práticas da escala Likert, assinale a opção correta:',
   alts:[
-    {t:"Uma ideia por afirmação, com os extremos bem rotulados.", w:""},
-    {t:"Juntar duas ideias numa afirmação, para encurtar.", w:"O certo é uma ideia por afirmação. Duas ideias juntas confundem quem responde."},
-    {t:"Escrever as afirmações já elogiando o produto, para animar quem responde.", w:"Isso é pergunta tendenciosa: induz a resposta."},
-    {t:"Deixar os pontos da escala sem nenhum rótulo.", w:"Os extremos precisam de rótulo claro (1 = discordo totalmente, 5 = concordo totalmente)."}
+    {t:"A afirmação falha porque junta duas ideias numa só e é tendenciosa, induzindo o respondente a concordar.", w:""},
+    {t:"A afirmação está correta, pois a escala de 1 a 5 com extremos rotulados garante, sozinha, a qualidade da medição.", w:"Os rótulos estão certos, mas a frase tem duas ideias e é tendenciosa."},
+    {t:"A afirmação está correta, já que perguntas que elogiam a empresa aumentam a sinceridade das respostas dos clientes.", w:"Elogiar na pergunta induz a resposta: é pergunta tendenciosa."},
+    {t:"O único erro está no número de pontos, pois a escala Likert exige obrigatoriamente dez pontos de resposta.", w:"A escala de 1 a 5 é a do exemplo da revisão. O problema é a frase."},
+    {t:"A escala Likert serve exclusivamente para medir frequência de compra, e não concordância com afirmações.", w:"É o contrário: Likert mede concordância ou discordância com afirmações."}
   ],
   correta:0,
-  why:'Likert mede concordância: 1 = discordo totalmente ... 5 = concordo totalmente. Boas práticas: <b>uma ideia por afirmação</b>, linguagem simples, <b>extremos bem rotulados</b>, sem pergunta tendenciosa e com teste prévio do questionário.'
+  why:'Likert mede concordância: 1 = discordo totalmente ... 5 = concordo totalmente. Boas práticas: <b>uma ideia por afirmação</b>, linguagem simples, extremos bem rotulados, <b>sem pergunta tendenciosa</b> e com teste prévio do questionário.'
 },
 {
   id:18, tema:"Pesquisa de marketing", fonte:"Exercício do prof. · Q16",
-  stem:'Nos testes, as pessoas preferiram o sabor da New Coke (1985), mas o lançamento fracassou. Qual falha de pesquisa isso mostra?',
+  stem:'Em 1985, uma gigante de refrigerantes trocou a fórmula do seu produto principal depois que milhares de testes cegos mostraram que os consumidores preferiam o sabor novo. O lançamento provocou protestos, e a fórmula antiga voltou às prateleiras em poucos meses.<br><br>Segundo a revisão, a principal falha de pesquisa nesse caso foi:',
   alts:[
-    {t:"Leitura equivocada dos resultados.", w:""},
-    {t:"Pergunta tendenciosa no questionário.", w:"O problema não foi a forma da pergunta, e sim tratar a preferência no teste como aceitação garantida."},
-    {t:"Amostra formada só por funcionários.", w:"O resumão não fala de amostra de funcionários nesse caso. A falha esperada é a leitura dos resultados."},
-    {t:"Uso exclusivo de dados secundários.", w:"Teste de sabor gera dado primário. A falha esperada é a leitura dos resultados."}
+    {t:"A leitura equivocada dos resultados: preferência no teste não é aceitação real, e o vínculo emocional com a marca foi ignorado.", w:""},
+    {t:"A ausência total de pesquisa, já que a empresa lançou o produto novo sem consultar nenhum consumidor antes.", w:"Houve muita pesquisa (testes cegos). O erro foi interpretar os resultados."},
+    {t:"O uso exclusivo de dados secundários desatualizados, coletados décadas antes para outro propósito.", w:"Os testes de sabor geraram dados primários. O erro foi a leitura."},
+    {t:"Uma amostra pequena demais e enviesada, formada apenas pelos funcionários e diretores da própria fábrica de refrigerantes, sem nenhum consumidor real.", w:"Foram milhares de testes com consumidores. O erro foi a leitura."},
+    {t:"A escolha da pesquisa causal, que é proibida para testar produtos alimentícios e bebidas.", w:"Não existe essa proibição. O erro foi a leitura dos resultados."}
   ],
   correta:0,
-  why:'Confundiu preferência no teste com aceitação real e ignorou o <b>vínculo emocional com a marca</b>. No exercício, a resposta esperada é <b>leitura equivocada dos resultados</b>. A Ford Edsel (1957) ilustra o mesmo erro, junto com o contexto econômico.'
+  why:'A New Coke confundiu preferência no teste com aceitação real e ignorou o <b>vínculo emocional com a marca</b>: <b>leitura equivocada dos resultados</b>. A Ford Edsel (1957) ilustra o mesmo erro, junto com o contexto econômico.'
 },
 {
   id:19, tema:"Pesquisa de marketing", fonte:"Treino extra do resumão",
-  stem:'A diretoria quer saber <b>qual porcentagem</b> dos clientes compra pelo aplicativo pelo menos uma vez por semana. A pesquisa indicada é:',
+  stem:'A diretoria de uma rede de pizzarias quer saber qual porcentagem dos clientes pede pelo aplicativo pelo menos uma vez por semana e em quais dias isso mais acontece.<br><br>O tipo de pesquisa mais adequado para responder a essa pergunta é:',
   alts:[
-    {t:"Descritiva.", w:""},
-    {t:"Causal.", w:"Causal testa efeito de uma variável. Aqui só se quer medir uma frequência."},
-    {t:"Exploratória.", w:"Exploratória é para entender um problema pouco claro. Aqui a pergunta já está definida: quanto."},
-    {t:"Qualitativa com grupo de foco.", w:"Grupo de foco não mede porcentagem do mercado."}
+    {t:"A pesquisa descritiva, que mede hábitos e frequências e responde a perguntas como quanto, quem e quando.", w:""},
+    {t:"A pesquisa exploratória, pois o problema é totalmente desconhecido e o objetivo é apenas levantar hipóteses.", w:"A pergunta já está definida (quanto, quando). Isso é medir: descritiva."},
+    {t:"A pesquisa causal, porque toda pergunta sobre frequência de compra exige, obrigatoriamente, um grupo teste e um grupo controle comparáveis.", w:"Não há efeito a testar, só uma frequência a medir."},
+    {t:"O grupo de foco, por ser a única técnica capaz de medir porcentagens exatas de um mercado.", w:"Grupo de foco é qualitativo: não mede porcentagem."},
+    {t:"Nenhuma pesquisa, já que hábitos de compra não podem ser medidos por métodos de marketing.", w:"Podem, sim: é o papel da pesquisa descritiva."}
   ],
   correta:0,
-  why:'Medir quanto, quem, quando e com que frequência = <b>descritiva</b>. Exemplo do resumão: “40% dos clientes compram pela manhã”.'
+  why:'Medir quanto, quem, quando e com que frequência = <b>descritiva</b>. Exemplo da revisão: “40% dos clientes compram pela manhã”.'
 },
 {
-  id:20, tema:"STP e segmentação", fonte:"Exercício do prof. · Q17",
-  stem:'Qual é a ordem do processo <b>STP</b>?',
-  alts:[
-    {t:"Segmentar, escolher o público-alvo e posicionar.", w:""},
-    {t:"Posicionar, segmentar e escolher o público-alvo.", w:"Posicionar é a última etapa: não dá para posicionar sem saber para quem."},
-    {t:"Escolher o público-alvo, segmentar e posicionar.", w:"Só dá para escolher o alvo depois de dividir o mercado em segmentos."},
-    {t:"Segmentar, posicionar e escolher o público-alvo.", w:"Primeiro se escolhe o público-alvo, depois se posiciona para ele."}
-  ],
+  id:20, tema:"STP e segmentação", fonte:"Exercício do prof. · Q17", fixa:true,
+  stem:'Uma startup de alimentos saudáveis criou o slogan e toda a campanha da marca antes mesmo de decidir se venderia para atletas, para idosos ou para pais de crianças pequenas. A campanha não convenceu nenhum dos três públicos.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","No processo STP, o posicionamento é a última etapa, depois da segmentação e da escolha do público-alvo."],PORQUE,["II","Não se consegue posicionar bem uma oferta sem saber para quem ela será feita."]],
+  tail:TAIL_AR,
+  alts:ar(["",
+    "A II é justamente o motivo da ordem: posiciona-se por último porque é preciso saber para quem.",
+    "A II é verdadeira: sem público definido, não há posicionamento.",
+    "A I é verdadeira: S → T → P, posicionamento por último.",
+    "As duas são verdadeiras."]),
   correta:0,
-  why:'<b>S</b>egmentação (dividir o mercado em grupos) → <b>T</b>argeting (escolher os segmentos que serão atendidos) → <b>P</b>osicionamento (ocupar um lugar claro na mente do alvo). A ordem importa: não se posiciona sem saber para quem.'
+  why:'<b>S</b>egmentação (dividir o mercado) → <b>T</b>argeting (escolher os segmentos) → <b>P</b>osicionamento (ocupar um lugar claro na mente do alvo). A ordem importa: não se posiciona sem saber para quem. A II justifica a I.'
 },
 {
-  id:21, tema:"STP e segmentação", fonte:"Exercício do prof. · Q18",
-  stem:'Pelo critério <b>MASDA</b>, o segmento <b>grande e rentável o suficiente</b> para valer o esforço é:',
+  id:21, tema:"STP e segmentação", fonte:"Exercício do prof. · Q18", fixa:true,
+  stem:'Uma escola de idiomas avalia se vale a pena criar um curso para motoristas de aplicativo da região. Para isso, aplica os critérios MASDA de um segmento atrativo e utilizável.<br><br>Sobre os critérios MASDA, avalie as afirmações:',
+  items:[["I","Mensurável: a escola consegue estimar o tamanho, as características e o poder de compra desse público?"],["II","Substancial: o segmento é grande ou rentável o suficiente para valer o esforço?"],["III","Diferenciável: a escola consegue alcançar e atender esse público pelos canais disponíveis?"],["IV","Acessível: a escola tem capacidade de criar ações eficazes para esse segmento?"]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"Substancial.", w:""},
-    {t:"Mensurável.", w:"Mensurável = dá para medir o tamanho e o poder de compra."},
-    {t:"Acessível.", w:"Acessível = dá para alcançar e atender esse público."},
-    {t:"Acionável.", w:"Acionável = a empresa tem capacidade de criar ações eficazes para ele."}
+    {t:"I e II, apenas.", w:""},
+    {t:"I e III, apenas.", w:"O III está errado: alcançar pelos canais é Acessível. Diferenciável é reagir de modo distinto."},
+    {t:"II e IV, apenas.", w:"O IV está errado: ter capacidade de criar ações é Acionável, não Acessível."},
+    {t:"I, II e IV, apenas.", w:"O IV está errado: isso é Acionável."},
+    {t:"I, II, III e IV.", w:"III e IV trocaram os nomes: alcançar = Acessível; capacidade de agir = Acionável."}
   ],
   correta:0,
-  why:'MASDA: <b>M</b>ensurável (dá para medir?), <b>A</b>cessível (dá para alcançar?), <b>S</b>ubstancial (vale investir?), <b>D</b>iferenciável (reage de modo distinto?), <b>A</b>cionável (temos como atender?).'
+  why:'MASDA: <b>M</b>ensurável (dá para medir?), <b>A</b>cessível (dá para alcançar?), <b>S</b>ubstancial (vale investir?), <b>D</b>iferenciável (reage de modo distinto?), <b>A</b>cionável (temos como atender?). III e IV estavam com o nome trocado.'
 },
 {
   id:22, tema:"STP e segmentação", fonte:"Treino extra do resumão",
-  stem:'Uma rede encontra um grupo de clientes rentável, mas não tem nenhum canal para chegar até ele. Qual critério MASDA falhou?',
+  stem:'Uma rede de academias identificou um grupo grande e rentável de trabalhadores de turno noturno, mas descobriu que não tem horário de funcionamento, canal de comunicação nem ponto de venda capazes de alcançá-los.<br><br>Pelo critério MASDA, o segmento deixa de ser utilizável porque falha no requisito:',
   alts:[
-    {t:"Acessível.", w:""},
-    {t:"Substancial.", w:"O grupo é rentável, então substancial ele é."},
-    {t:"Mensurável.", w:"Se a rede sabe que o grupo é rentável, conseguiu medir."},
-    {t:"Diferenciável.", w:"Diferenciável é reagir de modo distinto a uma proposta. O problema aqui é chegar até o público."}
+    {t:"Acessível, pois a empresa não consegue alcançar e atender esse público pelos canais disponíveis.", w:""},
+    {t:"Substancial, pois todo segmento de trabalhadores noturnos é necessariamente pequeno e pouco rentável.", w:"O caso diz que o grupo é grande e rentável: substancial ele é."},
+    {t:"Mensurável, pois é impossível estimar o tamanho de um grupo que trabalha durante a noite.", w:"A rede já identificou e dimensionou o grupo: mensurável ele é."},
+    {t:"Diferenciável, pois trabalhadores noturnos reagem exatamente igual a qualquer proposta de marketing.", w:"O problema do caso é chegar até o público: acessível."},
+    {t:"Nenhum, pois o MASDA avalia apenas o produto da empresa, e não o segmento de mercado.", w:"O MASDA avalia justamente o segmento."}
   ],
   correta:0,
   why:'Acessível = <b>consigo alcançar e atender esse público pelos canais disponíveis?</b> Sem canal, o segmento não é acessível.'
 },
 {
   id:23, tema:"STP e segmentação", fonte:"Exercício do prof. · Q19",
-  stem:'O <b>Starbucks Rewards</b> usa o histórico e a frequência de compra de cada cliente para dar recompensas. É segmentação:',
+  stem:'O programa de fidelidade de uma rede de cafeterias registra o que cada cliente compra, em que horário e com que frequência, e usa esse histórico para enviar recompensas personalizadas.<br><br>Considerando as bases de segmentação de mercado, essa prática é exemplo de segmentação:',
   alts:[
-    {t:"Comportamental.", w:""},
-    {t:"Demográfica.", w:"Demográfica = idade, renda, gênero, ocupação, escolaridade."},
-    {t:"Psicográfica.", w:"Psicográfica = estilo de vida, personalidade, valores."},
-    {t:"Geográfica.", w:"Geográfica = país, cidade, bairro, região, clima."}
+    {t:"Comportamental, baseada em frequência de compra, ocasião, benefícios procurados e fidelidade.", w:""},
+    {t:"Geográfica, baseada no país, na cidade, no bairro, na região e no clima onde o cliente vive.", w:"O programa usa o histórico de compras, não o endereço."},
+    {t:"Demográfica, baseada na idade, na renda, no gênero, na ocupação e na escolaridade do cliente.", w:"O programa usa o histórico de compras, não idade ou renda."},
+    {t:"Psicográfica, baseada exclusivamente na personalidade e nos valores declarados pelo cliente.", w:"Psicográfica é estilo de vida e valores. Histórico e frequência são comportamento."},
+    {t:"Indiferenciada, pois o programa trata todos os clientes exatamente da mesma forma, sem usar dado algum sobre eles.", w:"O programa usa o histórico de cada um. E indiferenciada é estratégia de cobertura, não base."}
   ],
   correta:0,
-  why:'<b>Comportamental</b>: frequência de compra, benefícios procurados, ocasião, fidelidade, uso. As 4 bases: geográfica, demográfica, psicográfica e comportamental.'
+  why:'<b>Comportamental</b>: frequência de compra, benefícios procurados, ocasião, fidelidade, uso (Starbucks Rewards). As 4 bases: geográfica, demográfica, psicográfica e comportamental.'
 },
 {
   id:24, tema:"STP e segmentação", fonte:"Treino extra do resumão",
-  stem:'Uma loja mira <b>jovens de 18 a 25 anos de Itaúna que treinam e compram suplementos toda semana</b>. Esse recorte é:',
+  stem:'Uma loja de suplementos decidiu focar em jovens de 18 a 25 anos, moradores de Itaúna, que treinam em academia e compram suplementos toda semana.<br><br>Sobre a segmentação adotada pela loja, assinale a opção correta:',
   alts:[
-    {t:"Segmentação multivariada.", w:""},
-    {t:"Segmentação só demográfica.", w:"Tem idade (demográfica), mas também cidade (geográfica) e hábito de compra (comportamental)."},
-    {t:"Micromarketing individual.", w:"Micromarketing ajusta a oferta a um local ou a uma pessoa. Aqui é um grupo definido por várias bases."},
-    {t:"Cobertura indiferenciada.", w:"Indiferenciada ignora os segmentos. Aqui o recorte é bem específico."}
+    {t:"É uma segmentação multivariada, que combina várias bases: geográfica, demográfica e comportamental.", w:""},
+    {t:"É uma segmentação exclusivamente demográfica, pois a idade é o único critério relevante do recorte.", w:"Tem idade (demográfica), mas também cidade (geográfica) e hábito de compra (comportamental)."},
+    {t:"É micromarketing, já que toda segmentação feita numa única cidade é, necessariamente, ajustada a cada indivíduo que compra na loja.", w:"Micromarketing é ajuste local ou individual. Aqui é um grupo definido por várias bases."},
+    {t:"É uma cobertura indiferenciada, pois atende todos os consumidores da cidade com a mesma oferta.", w:"O recorte é bem específico: o contrário de indiferenciada."},
+    {t:"É uma segmentação inválida, pois as bases de segmentação jamais podem ser combinadas entre si.", w:"Podem, sim: combinar bases é justamente a segmentação multivariada."}
   ],
   correta:0,
   why:'<b>Multivariada</b> = combinar duas ou mais bases: geográfica (Itaúna) + demográfica (18 a 25 anos) + comportamental (compra toda semana), além do estilo de vida (psicográfica).'
 },
 {
-  id:25, tema:"Cobertura de mercado", fonte:"Exercício do prof. · Q20",
-  stem:'A <b>Ferrari</b> atua só no segmento premium, com foco em exclusividade. Sua estratégia de cobertura de mercado é:',
-  alts:[
-    {t:"Concentrada (nicho).", w:""},
-    {t:"Micromarketing.", w:"Pegadinha: marca premium para um segmento estreito é concentrada. Micromarketing é local ou individual."},
-    {t:"Diferenciada.", w:"Diferenciada atende vários segmentos com ofertas distintas. A Ferrari foca um só."},
-    {t:"Indiferenciada (massa).", w:"Indiferenciada é uma oferta para o mercado inteiro. É o oposto da Ferrari."}
-  ],
-  correta:0,
-  why:'<b>Concentrada</b>: foco em um ou poucos segmentos bem definidos. Vantagem: especialização. Risco: dependência do nicho.'
+  id:25, tema:"Cobertura de mercado", fonte:"Exercício do prof. · Q20", fixa:true,
+  stem:'Uma montadora italiana de carros esportivos atua apenas no segmento de altíssimo luxo, limita a produção e recusa lançar modelos populares para preservar a exclusividade da marca.<br><br>Avalie as asserções a seguir e a relação proposta entre elas:',
+  items:[["I","A montadora adota a estratégia de cobertura de micromarketing, ajustando a oferta para cada bairro ou para cada indivíduo."],PORQUE,["II","A montadora concentra seus esforços num segmento premium específico, mantendo a exclusividade."]],
+  tail:TAIL_AR,
+  alts:ar([
+    "A I é falsa: foco num nicho premium é cobertura concentrada, não micromarketing.",
+    "A I é falsa: é concentrada. Pegadinha clássica.",
+    "É o contrário: a I é falsa e a II é verdadeira.",
+    "",
+    "A II é verdadeira: é o foco num nicho."]),
+  correta:3,
+  why:'A I é falsa e a II é verdadeira. Foco num segmento premium estreito = cobertura <b>concentrada</b> (nicho), e não micromarketing. Micromarketing é ajuste local ou individual.'
 },
 {
   id:26, tema:"Cobertura de mercado", fonte:"Exercício do prof. · Q21",
-  stem:'A P&G vende <b>Tide, Ariel e Gain</b>, marcas distintas para públicos distintos. Sua estratégia de cobertura é:',
+  stem:'Uma multinacional de produtos de limpeza vende três marcas de sabão em pó: uma para quem busca máximo poder de limpeza, outra para quem quer cuidado com as roupas e uma terceira, mais barata, para quem prioriza o preço.<br><br>Considerando as estratégias de cobertura de mercado, essa empresa adota:',
   alts:[
-    {t:"Diferenciada.", w:""},
-    {t:"Concentrada.", w:"Concentrada foca um nicho só. A P&G atende vários públicos."},
-    {t:"Indiferenciada.", w:"Indiferenciada teria uma oferta só para todos. A P&G tem uma marca por público."},
-    {t:"Micromarketing.", w:"Micromarketing é local ou individual. Aqui são segmentos inteiros."}
+    {t:"Cobertura diferenciada, com ofertas e marcas distintas para vários segmentos, com mais custo e complexidade.", w:""},
+    {t:"Cobertura concentrada, pois atua em um único nicho bem definido do mercado de produtos de limpeza.", w:"Concentrada foca um nicho só. Aqui são três públicos."},
+    {t:"Cobertura indiferenciada, já que vende o mesmo produto essencial para o mercado inteiro, sem distinção.", w:"São três marcas para três públicos: o oposto de indiferenciada."},
+    {t:"Micromarketing, porque fabrica um sabão personalizado para cada consumidor individual, ajustado à casa e ao bairro de cada um.", w:"Micromarketing é local ou individual. Aqui são segmentos inteiros."},
+    {t:"Nenhuma estratégia de cobertura, pois ter várias marcas é sinal de falta de planejamento da empresa.", w:"Várias marcas para públicos diferentes é a estratégia diferenciada (P&G: Tide, Ariel, Gain)."}
   ],
   correta:0,
-  why:'<b>Diferenciada</b>: ofertas ou marcas distintas para vários segmentos. Mais cobertura, mais complexidade e custo.'
+  why:'<b>Diferenciada</b>: ofertas ou marcas distintas para vários segmentos (P&G com Tide, Ariel e Gain). Mais cobertura, mais complexidade e custo.'
 },
 {
   id:27, tema:"Cobertura de mercado", fonte:"Treino extra do resumão",
-  stem:'Uma empresa lança <b>uma única oferta para o mercado inteiro</b>, sem adaptar para segmentos, apostando em escala. A cobertura é:',
+  stem:'Um fabricante de sal de cozinha vende um único produto, com a mesma embalagem e a mesma comunicação para todo o país, apostando em grande volume de produção e preço baixo.<br><br>Com base nas estratégias de cobertura de mercado, assinale a opção correta:',
   alts:[
-    {t:"Indiferenciada (massa).", w:""},
-    {t:"Diferenciada.", w:"Diferenciada teria ofertas diferentes por segmento."},
-    {t:"Concentrada (nicho).", w:"Concentrada foca um segmento pequeno, não o mercado inteiro."},
-    {t:"Micromarketing (local ou individual).", w:"Micromarketing é o extremo oposto: ajuste local ou individual."}
+    {t:"A empresa adota cobertura indiferenciada (de massa): uma oferta para o mercado amplo, com escala e pouca personalização.", w:""},
+    {t:"A empresa adota cobertura diferenciada, pois o sal atende consumidores de várias regiões diferentes do país.", w:"Diferenciada teria ofertas diferentes por segmento. Aqui é uma oferta só."},
+    {t:"A empresa adota cobertura concentrada, já que o sal de cozinha é um produto de nicho premium.", w:"Sal é produto de massa, não de nicho."},
+    {t:"A empresa adota micromarketing, adaptando o produto, a embalagem e a comunicação às preferências de cada bairro em que é vendido.", w:"O caso diz que é a mesma embalagem e a mesma comunicação para todo o país."},
+    {t:"A estratégia é impossível, pois o marketing moderno proíbe ofertas iguais para todo o mercado.", w:"Não existe essa proibição: é a cobertura indiferenciada."}
   ],
   correta:0,
   why:'<b>Indiferenciada</b>: uma oferta essencial para o mercado amplo, que minimiza as diferenças entre segmentos. Escala alta, pouca personalização.'
 },
 {
-  id:28, tema:"Diferenciação e posicionamento", fonte:"Exercício do prof. · Q22",
-  stem:'A <b>Singapore Airlines</b> é famosa pela qualidade do atendimento da tripulação. A diferenciação principal é por:',
+  id:28, tema:"Diferenciação e posicionamento", fonte:"Exercício do prof. · Q22", fixa:true,
+  stem:'Uma companhia aérea asiática investe pesado no treinamento da tripulação e é reconhecida no mundo todo pela atenção, pela cordialidade e pela competência dos comissários de bordo.<br><br>Sobre os tipos de diferenciação, avalie as afirmações:',
+  items:[["I","O caso descreve, principalmente, diferenciação por pessoas."],["II","Diferenciação por produto envolve qualidade, função, design e durabilidade."],["III","Diferenciação por canal envolve símbolos, comunicação, reputação e associações da marca."],["IV","Diferenciação por serviço envolve entrega, suporte, garantia e assistência."]],
+  tail:TAIL_COMB,
   alts:[
-    {t:"Pessoas.", w:""},
-    {t:"Serviço.", w:"Serviço é entrega, suporte, garantia. O destaque aqui é a equipe: pessoas."},
-    {t:"Imagem.", w:"Imagem é símbolo, comunicação e reputação. O diferencial citado é o atendimento da tripulação."},
-    {t:"Canal.", w:"Canal é distribuição e conveniência."}
+    {t:"I e II, apenas.", w:"O IV também está certo: serviço é entrega, suporte, garantia."},
+    {t:"II e III, apenas.", w:"O III está errado (isso é imagem) e o I ficou de fora."},
+    {t:"I, II e IV, apenas.", w:""},
+    {t:"I, III e IV, apenas.", w:"O III está errado: símbolos e reputação são imagem. Canal é distribuição e conveniência."},
+    {t:"I, II, III e IV.", w:"O III está errado: isso é diferenciação por imagem."}
   ],
-  correta:0,
-  why:'Diferenciação por <b>pessoas</b>: treinamento, atenção, competência, cordialidade. Os 5 tipos: produto, serviço, pessoas, canal e imagem.'
+  correta:2,
+  why:'Diferenciação por <b>pessoas</b>: treinamento, atenção, competência, cordialidade (Singapore Airlines). Os 5 tipos: produto, serviço, pessoas, <b>canal</b> (distribuição, conveniência) e <b>imagem</b> (símbolos, comunicação, reputação).'
 },
 {
   id:29, tema:"Diferenciação e posicionamento", fonte:"Exercício do prof. · Q23",
-  stem:'O <b>Walmart</b> vende marcas conhecidas a preços menores que os concorrentes. A proposta de valor é:',
+  stem:'Uma rede varejista norte-americana vende as mesmas marcas conhecidas que os concorrentes, mas a preços menores, e sustenta a promessa com compras em grande escala e custos operacionais baixos.<br><br>Considerando as propostas de valor, a estratégia dessa rede é:',
   alts:[
-    {t:"O mesmo por menos.", w:""},
-    {t:"Mais por menos.", w:"Mais por menos exige benefício superior. Aqui o benefício é o mesmo: as mesmas marcas."},
-    {t:"Menos por muito menos.", w:"Menos por muito menos é oferta simplificada. Aqui são as mesmas marcas conhecidas."},
-    {t:"Mais pelo mesmo.", w:"Mais pelo mesmo daria benefício maior pelo mesmo preço. Aqui o preço é que cai."}
+    {t:"O mesmo por menos: qualidade e marcas semelhantes às da concorrência, por um preço menor.", w:""},
+    {t:"Mais por mais: entrega superior, acompanhada de preço superior ao praticado pelos concorrentes.", w:"O preço é menor, não maior."},
+    {t:"Mais por menos: benefícios superiores e preço inferior, proposta facilmente sustentável por qualquer empresa.", w:"Mais por menos exige benefício superior, e a revisão diz que é difícil de sustentar."},
+    {t:"Menos por muito menos: oferta simplificada, com menos facilidades, e preço muito baixo.", w:"São as mesmas marcas conhecidas: o produto não foi simplificado."},
+    {t:"Mais pelo mesmo: benefícios maiores pelo mesmo preço praticado no mercado.", w:"O benefício é o mesmo e o preço é que cai."}
   ],
   correta:0,
-  why:'Propostas de valor: <b>mais por mais</b>, <b>mais pelo mesmo</b>, <b>o mesmo por menos</b>, <b>menos por muito menos</b> e <b>mais por menos</b>. Marcas conhecidas mais baratas = o mesmo por menos.'
+  why:'Propostas de valor: <b>mais por mais</b>, <b>mais pelo mesmo</b>, <b>o mesmo por menos</b>, <b>menos por muito menos</b> e <b>mais por menos</b>. Marcas conhecidas mais baratas = o mesmo por menos (Walmart).'
 },
 {
   id:30, tema:"Diferenciação e posicionamento", fonte:"Exercício do prof. · Q24",
-  stem:'Uma <b>declaração de posicionamento</b> completa precisa ter:',
+  stem:'Um estudante escreveu, para uma marca de cosméticos sustentáveis: <i>“Para consumidores que buscam autocuidado alinhado à sustentabilidade, a marca X é uma empresa de beleza que oferece produtos feitos com ingredientes da biodiversidade, porque mantém certificações e compromissos socioambientais públicos.”</i><br><br>Considerando a estrutura de uma declaração de posicionamento, assinale a opção correta:',
   alts:[
-    {t:"Para quem, o que é, o diferencial e a prova.", w:""},
-    {t:"Missão, visão, valores e o slogan da empresa.", w:"Missão, visão e valores falam da empresa, não do lugar da marca na mente do cliente."},
-    {t:"Produto, preço, praça e promoção.", w:"Esses são os 4 Ps, o composto de marketing."},
-    {t:"Forças, fraquezas, oportunidades e ameaças da marca.", w:"Isso é a análise SWOT."}
+    {t:"A declaração está completa, pois apresenta para quem, o que é (categoria), o diferencial e a prova que sustenta a promessa.", w:""},
+    {t:"A declaração está incompleta, pois toda declaração de posicionamento precisa conter a missão, a visão e os valores da empresa.", w:"Missão, visão e valores falam da empresa, não do lugar da marca na mente do cliente."},
+    {t:"A declaração está incompleta, pois deveria listar o produto, o preço, a praça e a promoção da marca.", w:"Esses são os 4 Ps. A declaração tem outras quatro partes: para quem, o que é, diferencial e prova."},
+    {t:"A declaração ficaria mais forte se trocasse a prova por “somos os melhores do mercado”, que dispensa evidências.", w:"A revisão manda evitar exatamente isso: “somos os melhores” sem benefício e sem evidência."},
+    {t:"A declaração está errada, pois o posicionamento deve ser definido antes da segmentação e da escolha do público-alvo.", w:"O posicionamento vem por último no STP."}
   ],
   correta:0,
-  why:'Modelo: “Para [público-alvo], a [marca] é [categoria] que oferece [diferencial], porque [prova].” Evite o “somos os melhores” sem dizer qual é o benefício e qual evidência o sustenta.'
+  why:'Declaração de posicionamento = <b>para quem</b> + <b>o que é</b> (categoria) + <b>diferencial</b> + <b>prova</b>. Modelo: “Para [público-alvo], a [marca] é [categoria] que oferece [diferencial], porque [prova].”'
 }
 ];
 
-/* Na ordem canônica a correta é sempre a primeira. Roda cada questão por um
+/* Nas questões de caso, a correta vem primeiro na ordem canônica. As de “I PORQUE II”
+   e de “É correto o que se afirma em” ficam na ordem do professor (fixa).
+   Nas outras, a correta é a primeira. Roda cada questão por um
    deslocamento próprio para que a resposta não caia sempre na letra A. */
 BANCO.forEach((q, k) => {
+  if(q.fixa) return;
   const shift = (k * 3 + 1) % q.alts.length;
   if(!shift) return;
   const orig = q.alts.slice();
@@ -935,7 +997,7 @@ const LEMBRETES = {
 const DISC = [
 {
   id:25, tema:"Comportamento do consumidor",
-  stem:'Explique o <b>modelo estímulo–resposta</b> do comportamento do consumidor: quais são os estímulos, o que fica na caixa-preta e quais são as respostas.',
+  stem:'Uma marca de tênis lança uma campanha com desconto e anúncios nas redes sociais. Um estudante vê a campanha, compara opções e acaba comprando outra marca numa loja on-line.<br><br>Considerando o modelo estímulo–resposta do comportamento do consumidor:<br>1. Identifique os estímulos de marketing e os estímulos do ambiente que atuam sobre o comprador.<br>2. Explique o que é a caixa-preta do comprador, o que fica nela e por que entendê-la é o desafio do marketing.',
   pontos:[
     "Estímulos de marketing: produto, preço, praça e promoção (os 4 Ps).",
     "Estímulos do ambiente: econômicos, tecnológicos, políticos e culturais.",
@@ -948,7 +1010,7 @@ const DISC = [
 },
 {
   id:26, tema:"Tipos de compra",
-  stem:'Explique os <b>quatro tipos de comportamento de compra</b>, com um exemplo de cada.',
+  stem:'O gerente de um shopping quer treinar os vendedores para atender clientes que compram carros, colchões, biscoitos e sal, cada um de um jeito.<br><br>Com base nos quatro comportamentos de compra:<br>1. Explique os dois critérios que formam o quadro dos comportamentos de compra.<br>2. Descreva os quatro tipos de compra, com um exemplo de cada.',
   pontos:[
     "Os dois critérios: o envolvimento do comprador e a diferença percebida entre as marcas.",
     "Complexa: alto envolvimento + marcas muito diferentes (ex.: carro).",
@@ -956,11 +1018,11 @@ const DISC = [
     "Busca por variedade: baixo envolvimento + diferenças percebidas (ex.: trocar o biscoito).",
     "Habitual: baixo envolvimento + pouca diferença (ex.: sal)."
   ],
-  modelo:'<b>Complexa</b>: alto envolvimento e marcas percebidas como diferentes; exemplo: escolher um carro. <b>Com redução de dissonância</b>: alto envolvimento e marcas parecidas; exemplo: colchão caro, seguido de dúvida depois da compra. <b>Busca por variedade</b>: baixo envolvimento e diferenças percebidas; exemplo: mudar o biscoito por curiosidade. <b>Habitual</b>: baixo envolvimento e pouca diferença percebida; exemplo: comprar sal por costume.'
+  modelo:'O quadro cruza o <b>nível de envolvimento</b> do comprador com as <b>diferenças percebidas entre as marcas</b>. <b>Complexa</b>: alto envolvimento e marcas percebidas como diferentes; exemplo: escolher um carro. <b>Com redução de dissonância</b>: alto envolvimento e marcas parecidas; exemplo: colchão caro, seguido de dúvida depois da compra. <b>Busca por variedade</b>: baixo envolvimento e diferenças percebidas; exemplo: mudar o biscoito por curiosidade. <b>Habitual</b>: baixo envolvimento e pouca diferença percebida; exemplo: comprar sal por costume.'
 },
 {
   id:27, tema:"Comportamento do consumidor",
-  stem:'Escolha um caso, o <b>McDonald’s na Índia</b> ou o <b>Pix</b>, e relacione com o comportamento do consumidor.',
+  stem:'A revisão traz dois casos: uma rede de lanches que mudou o cardápio para entrar na Índia e a chegada do Pix ao Brasil.<br><br>Escolha um desses casos e:<br>1. Diga qual conceito de comportamento do consumidor ele ilustra.<br>2. Explique como o caso se relaciona com esse conceito.',
   pontos:[
     "Disse qual caso escolheu.",
     "Ligou ao conceito certo: cultura e subcultura (McDonald’s) ou adoção de inovação (Pix).",
@@ -971,79 +1033,80 @@ const DISC = [
 },
 {
   id:28, tema:"Decisão e adoção",
-  stem:'Descreva as <b>etapas de adoção de um produto novo</b> e o que o marketing pode fazer em cada uma.',
+  stem:'Uma fintech vai lançar um cartão de crédito sem anuidade, controlado só pelo aplicativo.<br><br>Com base nas etapas de adoção de produtos novos:<br>1. Descreva as cinco etapas pelas quais o consumidor passa até adotar a novidade.<br>2. Indique uma ação de marketing que a fintech pode fazer em cada etapa.',
   pontos:[
     "Consciência: o consumidor descobre o produto; o marketing divulga.",
     "Interesse: busca informações; o marketing explica os benefícios.",
     "Avaliação: pensa se vale a pena; o marketing demonstra benefícios e credibilidade.",
-    "Experimentação: testa em pequena escala; o marketing oferece teste grátis, amostra ou demonstração.",
+    "Experimentação: testa em pequena escala; o marketing oferece teste, amostra ou demonstração.",
     "Adoção: passa a usar sempre; o marketing reduz barreiras, dá suporte e reforça a satisfação."
   ],
   modelo:'<b>Consciência</b>: o consumidor descobre o produto; o marketing divulga. <b>Interesse</b>: busca informações; o marketing explica. <b>Avaliação</b>: considera a utilidade; o marketing demonstra benefícios e credibilidade. <b>Experimentação</b>: testa em pequena escala; o marketing oferece demonstrações ou versões de teste. <b>Adoção</b>: passa a usar com regularidade; o marketing reduz barreiras, oferece suporte e reforça a satisfação.'
 },
 {
   id:29, tema:"Pesquisa de marketing",
-  stem:'Explique as <b>seis etapas da pesquisa de marketing</b> e por que a definição do problema é tão importante.',
+  stem:'As vendas do almoço de uma cafeteria caíram, e o dono quer “fazer uma pesquisa”.<br><br>Considerando o processo de pesquisa de marketing:<br>1. Apresente as seis etapas da pesquisa, na ordem.<br>2. Explique por que a definição do problema é decisiva e dê um exemplo de problema bem definido para a cafeteria.',
   pontos:[
     "1. Definir o problema e os objetivos.",
     "2. Desenvolver o plano (métodos, fontes, amostra, orçamento).",
     "3. Coletar as informações e 4. analisar as informações.",
     "5. Apresentar os resultados e 6. tomar a decisão.",
-    "Problema mal definido gera dados pouco úteis: nem amplo demais, nem restrito demais."
+    "Problema mal definido gera dados pouco úteis: nem amplo demais, nem restrito demais.",
+    "Exemplo bem definido: “quais fatores explicam a queda das vendas no almoço e que mudanças poderiam recuperá-las?”"
   ],
-  modelo:'A pesquisa começa com (1) definir o problema e os objetivos, depois (2) desenvolver o plano, (3) coletar os dados, (4) analisar as informações, (5) apresentar os resultados e (6) apoiar a tomada de decisão. O problema deve ser preciso o suficiente para orientar métodos e perguntas, mas amplo o bastante para não supor a causa antes de investigar. Uma definição ruim produz dados pouco úteis.'
+  modelo:'A pesquisa começa com (1) definir o problema e os objetivos, depois (2) desenvolver o plano, (3) coletar os dados, (4) analisar as informações, (5) apresentar os resultados e (6) apoiar a tomada de decisão. O problema deve ser preciso o suficiente para orientar métodos e perguntas, mas amplo o bastante para não supor a causa antes de investigar. “Como aumentar todas as vendas?” é amplo demais; “qual cor de embalagem aumenta 12% das vendas?” é restrito demais. Bem definido: “quais fatores explicam a queda das vendas no almoço e que mudanças poderiam recuperá-las?”.'
 },
 {
   id:30, tema:"Pesquisa de marketing",
-  stem:'Diferencie as pesquisas <b>exploratória, descritiva e causal</b>, com um exemplo de cada.',
+  stem:'A mesma cafeteria quer responder a três perguntas: por que perdeu clientes; quantos clientes compram café depois das 18h; e se um desconto aumentaria as vendas.<br><br>Com base nos tipos de pesquisa:<br>1. Diferencie a pesquisa exploratória, a descritiva e a causal.<br>2. Indique qual tipo de pesquisa responde a cada uma das três perguntas da cafeteria.',
   pontos:[
     "Exploratória: entender um problema pouco claro e levantar hipóteses.",
-    "Exemplo de exploratória (ex.: entrevistas abertas com clientes que sumiram).",
     "Descritiva: medir quanto, quem, quando, com que frequência.",
-    "Exemplo de descritiva (ex.: % que compra café depois das 18h).",
     "Causal: testar se X provoca mudança em Y, com grupo teste e controle.",
-    "Exemplo de causal (ex.: lojas com e sem desconto)."
+    "“Por que perdeu clientes” = exploratória (ex.: entrevistas abertas).",
+    "“Quantos compram depois das 18h” = descritiva.",
+    "“O desconto aumenta as vendas?” = causal (lojas com e sem desconto)."
   ],
-  modelo:'<b>Exploratória</b> procura entender questões ainda pouco claras; exemplo: entrevistar clientes de uma cafeteria sobre o que os deixa insatisfeitos. <b>Descritiva</b> mede comportamentos; exemplo: identificar a porcentagem que compra café depois das 18h. <b>Causal</b> testa o efeito de uma variável; exemplo: comparar cafeterias parecidas, algumas com desconto e outras sem, para estimar o efeito nas vendas.'
+  modelo:'<b>Exploratória</b> procura entender questões ainda pouco claras; responde “por que perdeu clientes”, por exemplo com entrevistas abertas. <b>Descritiva</b> mede comportamentos; responde “quantos compram café depois das 18h”. <b>Causal</b> testa o efeito de uma variável; responde “o desconto aumenta as vendas”, comparando cafeterias parecidas, algumas com desconto e outras sem.'
 },
 {
   id:31, tema:"Pesquisa de marketing",
-  stem:'Diferencie <b>dados primários e secundários</b>: definição, exemplos, vantagens e limitações.',
+  stem:'Antes de abrir uma academia, um empreendedor está em dúvida entre usar dados do IBGE ou contratar uma pesquisa própria com moradores do bairro.<br><br>Sobre a origem dos dados:<br>1. Diferencie dados primários e secundários, com exemplos.<br>2. Aponte uma vantagem e uma limitação de cada um e diga por onde o empreendedor deve começar.',
   pontos:[
     "Primários: coletados agora, para o problema atual (entrevistas, questionário, experimento).",
     "Primários: mais aderentes ao objetivo, mas custam mais e levam mais tempo.",
     "Secundários: coletados antes, para outra finalidade (IBGE, relatórios, estudos publicados).",
     "Secundários: mais baratos e rápidos, mas podem estar desatualizados ou não servir bem.",
-    "O ideal é olhar os secundários antes de planejar uma coleta nova."
+    "Começar pelos secundários e, se faltar algo, coletar primários."
   ],
-  modelo:'<b>Primários</b> são coletados especificamente para o problema atual, por entrevistas, experimentos e questionários. Têm maior aderência ao objetivo, mas podem custar mais e exigir tempo. <b>Secundários</b> foram coletados antes para outra finalidade, como relatórios, IBGE e pesquisas existentes. São mais baratos e rápidos, mas podem ter limitações de atualidade ou de pertinência. O ideal é checar as fontes existentes antes de planejar uma coleta nova.'
+  modelo:'<b>Primários</b> são coletados especificamente para o problema atual, por entrevistas, experimentos e questionários. Têm maior aderência ao objetivo, mas podem custar mais e exigir tempo. <b>Secundários</b> foram coletados antes para outra finalidade, como relatórios, IBGE e pesquisas existentes. São mais baratos e rápidos, mas podem ter limitações de atualidade ou de pertinência. O ideal é checar as fontes existentes primeiro e, se houver lacunas, coletar dados primários complementares.'
 },
 {
   id:32, tema:"Pesquisa de marketing",
-  stem:'Cite <b>dois casos de pesquisa mal conduzida</b> e explique a falha de cada um.',
+  stem:'Em 1985, uma gigante de refrigerantes mudou a fórmula do produto principal depois de testes de sabor favoráveis e teve de voltar atrás. Em 1957, uma montadora lançou um modelo que fracassou, apesar de muita pesquisa.<br><br>Com base nos erros comuns em pesquisas:<br>1. Explique a falha de pesquisa no caso da New Coke.<br>2. Explique a falha no caso do Ford Edsel e o que os dois casos têm em comum.',
   pontos:[
-    "New Coke (Coca-Cola, 1985).",
-    "Falha da New Coke: tratou a preferência no teste como aceitação e ignorou o vínculo emocional com a marca.",
-    "Ford Edsel (1957).",
-    "Falha do Edsel: leu errado o que o consumidor queria e o contexto econômico.",
-    "Ligou o erro à interpretação dos resultados e ao contexto real de compra."
+    "New Coke: tratou a preferência no teste como aceitação real.",
+    "New Coke: ignorou o vínculo emocional com a marca.",
+    "Ford Edsel: leu errado o que o consumidor queria.",
+    "Ford Edsel: ignorou o contexto econômico.",
+    "Em comum: leitura equivocada dos resultados, longe do contexto real de compra."
   ],
-  modelo:'<b>New Coke (1985)</b>: o material de revisão sugere discutir a interpretação exagerada dos testes de preferência, sem dar peso ao vínculo emocional e ao significado da marca. <b>Ford Edsel (1957)</b>: ilustra a leitura equivocada das preferências dos consumidores e do contexto econômico. Nos dois casos, a resposta deve ligar o erro à interpretação dos resultados e ao contexto real de compra.'
+  modelo:'<b>New Coke (1985)</b>: o material de revisão sugere discutir a interpretação exagerada dos testes de preferência, sem dar peso ao vínculo emocional e ao significado da marca. <b>Ford Edsel (1957)</b>: ilustra a leitura equivocada das preferências dos consumidores e do contexto econômico. Nos dois casos, o erro está na interpretação dos resultados, desligada do contexto real de compra.'
 },
 {
   id:33, tema:"STP e segmentação",
-  stem:'Explique o <b>processo STP</b> e por que a ordem das etapas importa.',
+  stem:'Uma startup de alimentos saudáveis criou slogan e campanha antes de escolher para quem iria vender, e a campanha não convenceu ninguém.<br><br>Considerando o processo STP:<br>1. Explique cada uma das três etapas (segmentação, escolha do público-alvo e posicionamento).<br>2. Explique por que a ordem das etapas importa, usando o caso da startup.',
   pontos:[
     "Segmentação: dividir o mercado em grupos com diferenças relevantes.",
     "Targeting: avaliar a atratividade dos segmentos e a capacidade da empresa, e escolher quais atender.",
     "Posicionamento: definir o benefício e o diferencial percebidos pelo público escolhido.",
-    "A ordem importa: não dá para criar a proposta sem decidir para quem."
+    "A ordem importa: não dá para criar a proposta sem decidir para quem; a startup posicionou antes de escolher."
   ],
-  modelo:'<b>Segmentação</b>: dividir o mercado em grupos com diferenças relevantes. <b>Escolha do alvo</b>: avaliar a atratividade dos segmentos e a capacidade da empresa para selecionar os que vai atender. <b>Posicionamento</b>: definir o benefício e o diferencial percebidos pelo público escolhido. A ordem importa porque a empresa não consegue criar uma mensagem e uma proposta convincentes sem decidir para quem pretende gerar valor.'
+  modelo:'<b>Segmentação</b>: dividir o mercado em grupos com diferenças relevantes. <b>Escolha do alvo</b>: avaliar a atratividade dos segmentos e a capacidade da empresa para selecionar os que vai atender. <b>Posicionamento</b>: definir o benefício e o diferencial percebidos pelo público escolhido. A ordem importa porque a empresa não consegue criar uma mensagem e uma proposta convincentes sem decidir para quem pretende gerar valor. A startup fez o P antes do S e do T, e por isso a campanha não falou com ninguém.'
 },
 {
   id:34, tema:"STP e segmentação",
-  stem:'Explique as <b>quatro bases de segmentação</b> e o que é <b>segmentação multivariada</b>.',
+  stem:'Uma rede de academias quer dividir o mercado de Itaúna para criar planos diferentes.<br><br>Sobre as bases de segmentação:<br>1. Explique as quatro bases de segmentação, com uma variável de cada.<br>2. Explique o que é segmentação multivariada e dê um exemplo para a academia.',
   pontos:[
     "Geográfica: país, cidade, bairro, clima.",
     "Demográfica: idade, renda, gênero, ocupação.",
@@ -1051,22 +1114,22 @@ const DISC = [
     "Comportamental: frequência de compra, fidelidade, benefícios (ex.: Starbucks Rewards).",
     "Multivariada: combina duas ou mais bases, com exemplo."
   ],
-  modelo:'<b>Geográfica</b>: cidade e clima. <b>Demográfica</b>: idade e renda. <b>Psicográfica</b>: valores e estilo de vida. <b>Comportamental</b>: frequência de compra e fidelidade; o Starbucks Rewards é exemplo, pois usa frequência e histórico de compras. <b>Multivariada</b>: mistura várias bases, como consumidores de 20 a 35 anos de uma cidade que praticam exercícios e compram suplementos todo mês.'
+  modelo:'<b>Geográfica</b>: cidade e clima. <b>Demográfica</b>: idade e renda. <b>Psicográfica</b>: valores e estilo de vida. <b>Comportamental</b>: frequência de compra e fidelidade; o Starbucks Rewards é exemplo, pois usa frequência e histórico de compras. <b>Multivariada</b>: mistura várias bases; para a academia, por exemplo, moradores de Itaúna de 20 a 35 anos que treinam e compram suplementos todo mês.'
 },
 {
   id:35, tema:"Cobertura de mercado",
-  stem:'Explique as <b>quatro estratégias de cobertura de mercado</b>, com exemplo e vantagem ou risco de cada.',
+  stem:'Quatro empresas atuam de jeitos diferentes: um fabricante de sal vende o mesmo produto para todo o país; uma multinacional tem três marcas de sabão em pó para públicos distintos; uma montadora italiana só faz carros de altíssimo luxo; e uma padaria adapta as ofertas a cada bairro e a cada cliente fiel.<br><br>Com base nas estratégias de cobertura de mercado:<br>1. Identifique a estratégia de cada empresa.<br>2. Aponte uma vantagem ou um risco de cada estratégia.',
   pontos:[
-    "Indiferenciada: uma oferta de massa para todos; ganha escala.",
-    "Diferenciada: ofertas diferentes para vários segmentos (P&G); amplia a cobertura, mas custa mais.",
-    "Concentrada: foco num nicho (Ferrari); especialização, mas depende do nicho.",
-    "Micromarketing: ajuste local ou individual; preciso, mas complexo de operar."
+    "Sal = indiferenciada (massa); vantagem: escala.",
+    "Sabão em pó = diferenciada (P&G); amplia a cobertura, mas custa mais.",
+    "Montadora de luxo = concentrada (Ferrari); especialização, mas dependência do nicho.",
+    "Padaria = micromarketing (local ou individual); preciso, mas complexo de operar."
   ],
-  modelo:'<b>Indiferenciada</b>: uma oferta de massa com poucas adaptações, favorecendo a escala. <b>Diferenciada</b>: ofertas diferentes para vários segmentos, como a P&G com marcas distintas; amplia a cobertura, mas aumenta os custos. <b>Concentrada</b>: foco em nicho, como a Ferrari; permite especialização, mas cria dependência do público escolhido. <b>Micromarketing</b>: adapta a oferta a uma localidade ou até a um consumidor; é preciso, porém complexo de operar.'
+  modelo:'<b>Indiferenciada</b> (o sal): uma oferta de massa com poucas adaptações, favorecendo a escala. <b>Diferenciada</b> (o sabão em pó, como a P&amp;G com marcas distintas): amplia a cobertura, mas aumenta os custos. <b>Concentrada</b> (a montadora, como a Ferrari): foco em nicho; permite especialização, mas cria dependência do público escolhido. <b>Micromarketing</b> (a padaria): adapta a oferta a uma localidade ou até a um consumidor; é preciso, porém complexo de operar.'
 },
 {
   id:36, tema:"Diferenciação e posicionamento",
-  stem:'Escreva uma <b>declaração de posicionamento completa</b> para uma marca e diga qual é a diferenciação e a proposta de valor dela.',
+  stem:'Você foi contratado para reposicionar uma marca brasileira conhecida (pode ser a Natura ou outra de sua escolha).<br><br>Considerando o posicionamento:<br>1. Escreva uma declaração de posicionamento completa, com as quatro partes.<br>2. Indique a diferenciação predominante e a proposta de valor da marca.',
   pontos:[
     "Para quem: o público-alvo.",
     "O que é: a categoria do produto ou serviço.",
