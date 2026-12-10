@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Simulado Fundamentos de Marketing · Consumidor, pesquisa e STP</title>
-<meta name="claude:search" content="Simulado interativo de Fundamentos de Marketing com 30 questões objetivas e 12 discursivas com resposta modelo, feito em cima do exercício de revisão do professor. Segue os slides do professor. Cobre comportamento do consumidor, caixa-preta, fatores de influência, tipos de decisão de compra, adoção de produtos novos, pesquisa de marketing, abordagens, medidas qualitativas, dados primários e secundários, amostragem, escala Likert, erros de pesquisa, STP, MASDA, bases de segmentação, escolha do alvo, estratégias de cobertura, diferenciação, mapa de posicionamento, proposta de valor e declaração de posicionamento.">
+<meta name="claude:search" content="Simulado interativo de Fundamentos de Marketing com 30 questões objetivas e 3 discursivas com resposta modelo, feito em cima do exercício de revisão do professor. Segue os slides do professor. Cobre comportamento do consumidor, caixa-preta, fatores de influência, tipos de decisão de compra, adoção de produtos novos, pesquisa de marketing, abordagens, medidas qualitativas, dados primários e secundários, amostragem, escala Likert, erros de pesquisa, STP, MASDA, bases de segmentação, escolha do alvo, estratégias de cobertura, diferenciação, mapa de posicionamento, proposta de valor e declaração de posicionamento.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Spectral:wght@500;600;700&display=swap">
@@ -365,7 +365,7 @@ details.rq .why b{color:var(--ink)}
     <div class="hero">
       <span class="tag">Universidade de Itaúna · Fundamentos de Marketing</span>
       <h1>Estudo direcionado para a prova</h1>
-      <p class="lead">Primeiro leia o estudo: uma ideia por linha, com exemplo do dia a dia. Depois treine as 30 objetivas e as 12 discursivas.</p>
+      <p class="lead">Primeiro leia o estudo: uma ideia por linha, com exemplo do dia a dia. Depois treine as 30 objetivas e as 3 discursivas.</p>
     </div>
 
     <div class="card comece">
@@ -393,7 +393,7 @@ details.rq .why b{color:var(--ink)}
           <li><b>Exercício de revisão</b><span class="grow"></span><span class="when">24</span></li>
           <li><b>Slides do Mateus</b><span class="grow"></span><span class="when">4</span></li>
           <li><b>Matéria do Otto</b><span class="grow"></span><span class="when">2</span></li>
-          <li><b>Discursivas</b><span class="grow"></span><span class="when">12</span></li>
+          <li><b>Discursivas</b><span class="grow"></span><span class="when">3</span></li>
         </ul>
         <p class="fineprint" style="margin-top:10px">Cada questão mostra de onde veio. A fonte principal são os 3 slides do Mateus: consumidor, pesquisa e segmentação. As questões seguem o jeito da prova: caso prático, 5 alternativas, “I PORQUE II” e “É correto o que se afirma em”.</p>
       </div>
@@ -423,7 +423,7 @@ details.rq .why b{color:var(--ink)}
         <button class="linkbtn" id="resumeBtn" type="button">Continuar</button>
       </div>
       <button class="btn btn-primary btn-wide" id="startBtn" type="button">Bora. 30 objetivas.</button>
-      <button class="btn btn-ghost btn-wide" id="discBtn" type="button">Treinar as 12 discursivas</button>
+      <button class="btn btn-ghost btn-wide" id="discBtn" type="button">Treinar as 3 discursivas</button>
     </div>
 
     <div class="card mapas">
@@ -512,7 +512,7 @@ details.rq .why b{color:var(--ink)}
       </dl>
     </div>
 
-    <button class="btn btn-ghost btn-wide discgo" id="doneDiscBtn" type="button">Agora as 12 discursivas</button>
+    <button class="btn btn-ghost btn-wide discgo" id="doneDiscBtn" type="button">Agora as 3 discursivas</button>
     <div class="endbar">
       <button class="btn btn-ghost" id="redoWrongBtn" type="button">Refazer só as que errei</button>
       <button class="btn btn-primary" id="redoAllBtn" type="button">Refazer tudo</button>
@@ -541,8 +541,8 @@ details.rq .why b{color:var(--ink)}
 
   <section id="screenDisc" hidden>
     <div class="dhero">
-      <span class="tag">Exercício de revisão · questões 25 a 36</span>
-      <h1>As 12 discursivas</h1>
+      <span class="tag">Uma de cada unidade · questões 31 a 33</span>
+      <h1>As 3 discursivas</h1>
       <p class="lead">Escreva a resposta do seu jeito. Depois toque em “Ver resposta modelo” e marque os pontos que você colocou. Na prova, cada ponto que falta é nota que vai embora.</p>
       <p class="disctotal" id="discTotal"></p>
     </div>
@@ -1924,6 +1924,10 @@ const DISC = [
 }
 ];
 
+/* Só 3 discursivas, uma de cada unidade do Mateus (tipos de decisão, tipos de pesquisa e
+   declaração de posicionamento), numeradas depois das 30 objetivas. */
+DISC.splice(0, DISC.length, ...[26, 30, 36].map((id, i) => Object.assign(DISC.find(x => x.id === id), {id: 31 + i})));
+
 const ZOA_OK = [
   "Isso! Tá certo.",
   "Acertou na mosca. Público-alvo atingido.",
@@ -2039,7 +2043,7 @@ function mostra(qual){
   if(qual === "intro"){ el("rail").style.width = "0%"; el("subtitle").textContent = SUB0; montaIntro(); }
   if(qual === "done"){ el("rail").style.width = "100%"; el("subtitle").textContent = "Gabarito comentado"; }
   if(qual === "estudo"){ el("rail").style.width = "0%"; el("subtitle").textContent = "Estudo direcionado"; }
-  if(qual === "disc"){ el("rail").style.width = "0%"; el("subtitle").textContent = "Discursivas · 25 a 36"; montaDisc(); }
+  if(qual === "disc"){ el("rail").style.width = "0%"; el("subtitle").textContent = "Discursivas · 31 a 33"; montaDisc(); }
 }
 
 function render(){
